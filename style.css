@@ -1,0 +1,485 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/0/0a/3840x2160-feldgrau-solid-color-background.jpg);
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------- REGISTER CONTAINER (GLASS EFFECT) ---------- */
+.register-container {
+  width: 100%;
+  max-width: 420px;
+  margin: 70px auto;
+  padding: 30px;
+  
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  text-align: center;
+  color: #fff;
+}
+
+.register-container h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.register-container p {
+  color: #e5e5e5;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* ---------- INPUT FIELDS ---------- */
+.register-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.register-container input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.register-container input:focus {
+  border-color: #fff;
+  outline: none;
+  background: rgba(255,255,255,0.3);
+}
+
+/* First + Last name inputs */
+.name-fields {
+  display: flex;
+  gap: 10px;
+}
+
+.name-fields input {
+  flex: 1;
+}
+
+/* ---------- Show Password as small badge near confirm input ---------- */
+.show-pass-container {
+  display: flex;
+  justify-content: end;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+
+.show-pass-container label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  background: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.3);
+  font-size: 12px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ---------- BUTTON ---------- */
+.register-container button {
+  width: 100%;
+  padding: 12px;
+
+  background: #ffffff;
+  color: #000;
+  font-weight: bold;
+
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: 17px;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.register-container button:hover {
+  background: #d6d6d6;
+}
+
+/* ---------- LOGIN LINK ---------- */
+.toggle {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.toggle:hover {
+  text-decoration: underline;
+}
+/* ---------- LOGIN CONTAINER (GLASS EFFECT SAME AS REGISTER) ---------- */
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  margin: 70px auto;
+  padding: 30px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  text-align: center;
+  color: #fff;
+}
+
+.login-container h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ---------- INPUTS ---------- */
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.2);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.login-container input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.login-container input:focus {
+  border-color: #fff;
+  outline: none;
+  background: rgba(255,255,255,0.3);
+}
+
+/* ---------- SHOW PASSWORD LABEL ---------- */
+.login-container label {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 6px;
+
+  background: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  width: fit-content;
+
+  margin-top: 5px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.3);
+
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ---------- BUTTON ---------- */
+.login-container button {
+  width: 100%;
+  padding: 12px;
+
+  background: #ffffff;
+  color: #000;
+  font-weight: bold;
+
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-size: 17px;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.login-container button:hover {
+  background: #d6d6d6;
+}
+
+/* ---------- REGISTER LINK ---------- */
+.login-container .toggle {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-container .toggle:hover {
+  text-decoration: underline;
+}
+
+/* ---------- TASK PAGE MAIN LAYOUT ---------- */
+#task-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+
+  color: #fff;
+}
+
+/* ---------- HEADER ---------- */
+#task-page header h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* ---------- MAIN LAYOUT SPLIT (Pending / Completed) ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* ---------- SECTIONS ---------- */
+.section {
+  padding: 20px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255,255,255,0.25);
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.section h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* Task count bubble */
+.count {
+  background: rgba(255,255,255,0.25);
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ---------- TASK LIST ---------- */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  background: rgba(255,255,255,0.20);
+  padding: 12px 15px;
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Buttons inside tasks */
+.task-list button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #fff;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-list button:hover {
+  background: #ddd;
+}
+
+/* ---------- FLOATING ADD BUTTON (FAB) ---------- */
+.fab {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+  border: none;
+  font-size: 30px;
+  font-weight: bold;
+
+  background: white;
+  color: #000;
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: 0.2s ease;
+}
+
+.fab:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- LOGOUT BUTTON ---------- */
+.logout {
+  margin: 25px auto;
+  display: block;
+
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+
+  background: #ffffff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.logout:hover {
+  background: #ddd;
+}
+
+/* ------ MODAL BACKDROP (blur overlay) ------ */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+  display: none; /* Show via JS */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* ------ MODAL BOX ------ */
+.modal {
+  width: 90%;
+  max-width: 420px;
+
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 25px;
+
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+
+  color: #fff;
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Title */
+.modal h3 {
+  font-size: 22px;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* ------ FORM ROW ------ */
+.form-row {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-row label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #eee;
+}
+
+.form-row input,
+.form-row textarea {
+  padding: 12px;
+  font-size: 15px;
+
+  background: rgba(255,255,255,0.20);
+  border: 1px solid rgba(255,255,255,0.35);
+
+  border-radius: 10px;
+  color: #fff;
+}
+
+.form-row textarea {
+  height: 70px;
+  resize: none;
+}
+
+/* ------ BUTTONS (Cancel / Save) ------ */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.controls button {
+  width: 48%;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Cancel Button */
+#cancel-btn {
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+}
+
+#cancel-btn:hover {
+  background: rgba(255,255,255,0.45);
+}
+
+/* Save Button */
+.controls button[type="submit"] {
+  background: #ffffff;
+  color: #000;
+}
+
+.controls button[type="submit"]:hover {
+  background: #ddd;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}

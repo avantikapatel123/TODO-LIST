@@ -1,0 +1,117 @@
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- REGISTER PAGE -->
+  <div class="register-container" id="register-page">
+    <h2>Register</h2>
+    <p>Create your account. It's free and only takes a minute.</p>
+
+    <form id="register-form">
+      <div class="name-fields">
+        <input type="text" id="reg-first" placeholder="First Name" required />
+        <input type="text" id="reg-last" placeholder="Last Name" required />
+      </div>
+
+      <input type="email" id="reg-email" placeholder="Email" required />
+      <input type="password" id="reg-pass" placeholder="Password" required />
+      <input type="password" id="reg-cpass" placeholder="Confirm Password" required />
+
+     <div class="show-pass-container">
+     <label>
+      <input type="checkbox" onclick="toggleRegisterPass()"> Show Password
+     </label>
+     </div>
+
+
+      <button type="submit">Register Now</button>
+    </form>
+
+    <p class="toggle" onclick="showLogin()">Already have an account? Login</p>
+  </div>
+
+  <!-- LOGIN PAGE -->
+  <div class="login-container page" id="login-page" style="display: none;">
+    <h2>Login</h2>
+
+    <form id="login-form">
+      <input type="email" id="login-email" placeholder="Email" required />
+      <input type="password" id="login-pass" placeholder="Password" required />
+
+      <label>
+        <input type="checkbox" onclick="toggleLoginPass()" /> Show
+      </label>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="toggle" onclick="showRegister()">Don't have an account? Register now</p>
+  </div>
+
+  <!-- TASK MANAGER PAGE -->
+  <div id="task-page" class="page" style="display:none">
+    <header>
+      <h1>Task Manager — Pending & Completed</h1>
+
+    </header>
+         
+    <main class="layout">
+      <section class="section pending">
+        <h2>
+          Pending Tasks
+          <span class="count" id="pending-count">0</span>
+        </h2>
+        <ul id="pending-list" class="task-list"></ul>
+      </section>
+
+      <section class="section completed">
+        <h2>
+          Completed Tasks
+          <span class="count" id="completed-count">0</span>
+        </h2>
+        <ul id="completed-list" class="task-list"></ul>
+      </section>
+    </main>
+           <button id="logout-btn" class="logout">Logout</button>
+
+    <button class="fab" id="open-add">+</button>
+
+    <!-- MODAL -->
+    <div class="modal-backdrop" id="modal-backdrop">
+      <div class="modal">
+        <h3 id="modal-title">Add Task</h3>
+        <form id="task-form">
+          <input type="hidden" id="task-id">
+
+          <div class="form-row">
+            <label>Title</label>
+            <input id="task-title" type="text" required>
+          </div>
+
+          <div class="form-row">
+            <label>Description</label>
+            <textarea id="task-desc"></textarea>
+          </div>
+
+          <div class="controls">
+            <button type="button" id="cancel-btn">Cancel</button>
+            <button type="submit">Save</button>
+          </div>
+        </form>
+      </div>
+ 
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
